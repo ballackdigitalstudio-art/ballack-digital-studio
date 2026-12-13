@@ -174,3 +174,33 @@ h2 { font-size: clamp(34px, 4.5vw, 52px); }
   .service-detail-card ul { grid-template-columns: 1fr; }
   .services-cta { padding: 68px 0; }
 }
+
+/* Personal profile service detail page */
+.service-page-hero { padding: 105px 0 100px; color: #fff; background: radial-gradient(ellipse at 82% 35%, #263e78 0%, transparent 43%), linear-gradient(120deg, #101a35, #14234a 65%, #101a35); }
+.service-back { display: inline-block; margin-bottom: 48px; color: rgba(255,255,255,.7); font-size: 12px; }
+.service-back:hover { color: var(--cyan); }
+.service-page-hero h1 { margin: 0; max-width: 850px; font: 700 clamp(48px, 8vw, 88px)/1.04 var(--font-display); letter-spacing: -3.5px; }
+.service-page-hero h1 em { color: var(--cyan); font-style: normal; }
+.service-page-lead { max-width: 690px; margin: 28px 0 28px; color: rgba(255,255,255,.73); font-size: 16px; line-height: 1.9; }
+.service-page-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 90px; align-items: start; }
+.service-page-grid h2 { color: var(--navy); font-size: clamp(34px, 4.5vw, 52px); }
+.service-page-grid h2 em { color: var(--blue); font-style: normal; }
+.service-page-copy { color: var(--muted); font-size: 14px; line-height: 1.9; }
+.service-check-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; margin: 24px 0 0; padding-left: 19px; color: var(--ink); }
+.service-page-features { padding: 94px 0 105px; color: white; background: var(--navy); }
+.service-page-features h2 { max-width: 760px; margin-bottom: 45px; font-size: clamp(34px, 4.5vw, 52px); }
+.service-page-features h2 em { color: var(--cyan); font-style: normal; }
+.service-feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.service-feature-grid article { min-height: 190px; padding: 26px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.035); }
+.service-feature-grid article > span { color: var(--cyan); font: 700 11px var(--font-display); }
+.service-feature-grid h3 { margin: 20px 0 8px; font: 700 19px var(--font-display); }
+.service-feature-grid p { max-width: 440px; margin: 0; color: rgba(255,255,255,.65); font-size: 13px; line-height: 1.8; }
+@media (max-width: 680px) {
+  .service-page-hero { padding: 76px 0 72px; }
+  .service-back { margin-bottom: 35px; }
+  .service-page-hero h1 { letter-spacing: -2px; }
+  .service-page-lead { font-size: 14px; }
+  .service-page-grid { grid-template-columns: 1fr; gap: 22px; }
+  .service-check-list, .service-feature-grid { grid-template-columns: 1fr; }
+  .service-page-features { padding: 72px 0; }
+}
