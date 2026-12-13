@@ -330,3 +330,9 @@ h2 { font-size: clamp(34px, 4.5vw, 52px); }
 .portfolio-note>.container>p:not(.eyebrow){max-width:650px;color:rgba(255,255,255,.7);font-size:14px;line-height:1.9}
 .portfolio-note .button{display:inline-flex;margin-top:15px}
 @media(max-width:680px){.portfolio-hero{padding:82px 0 70px}.portfolio-hero h1,.portfolio-note h2{letter-spacing:-2px}.portfolio-lead{font-size:14px}.portfolio-intro-row{grid-template-columns:1fr;gap:18px}.portfolio-showcase{padding-bottom:72px}.portfolio-grid{grid-template-columns:1fr;gap:18px}.portfolio-preview{min-height:230px}.portfolio-card-body{padding:22px}.portfolio-note{padding:72px 0}}
+
+@media (max-width: 1050px) and (min-width: 681px) {
+  .nav-wrap { gap: 16px; }
+  .site-nav { gap: 13px; font-size: 12px; }
+  .site-nav .nav-cta { padding: 10px 12px; }
+}
