@@ -224,6 +224,10 @@ h2 { font-size: clamp(34px, 4.5vw, 52px); }
 .contact-details span { color: #8a93a5; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
 .contact-details a { color: var(--navy); font-size: 12px; font-weight: 600; text-decoration: none; }
 .contact-details a:hover { color: var(--blue); text-decoration: underline; }
+.contact-link { display: inline-flex; align-items: center; gap: 9px; }
+.contact-icon { width: 19px; height: 19px; flex: 0 0 19px; fill: currentColor; }
+.whatsapp-icon { color: #20a765; }
+.contact-value { color: inherit; }
 
 
 /* About Ballack Digital Studio page */
