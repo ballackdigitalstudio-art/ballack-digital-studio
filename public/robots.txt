@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ballack-digital-studio.pages.dev/sitemap.xml
