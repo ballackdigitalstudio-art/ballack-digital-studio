@@ -17,6 +17,12 @@ if (menuButton && siteNav) {
   });
 }
 
+const serviceBackLink = document.querySelector(".service-back");
+if (serviceBackLink) {
+  const source = new URLSearchParams(window.location.search).get("from");
+  serviceBackLink.href = source === "layanan" ? "layanan.html" : "index.html#layanan";
+}
+
 const yearElement = document.querySelector("#year");
 if (yearElement) {
   yearElement.textContent = String(new Date().getFullYear());
