@@ -224,3 +224,44 @@ h2 { font-size: clamp(34px, 4.5vw, 52px); }
 .contact-details span { color: #8a93a5; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
 .contact-details a { color: var(--navy); font-size: 12px; font-weight: 600; text-decoration: none; }
 .contact-details a:hover { color: var(--blue); text-decoration: underline; }
+
+
+/* About Ballack Digital Studio page */
+.about-hero { padding: 112px 0 96px; color: #fff; background: radial-gradient(ellipse at 82% 35%, #263e78 0%, transparent 43%), linear-gradient(120deg, #101a35, #14234a 65%, #101a35); }
+.about-hero h1, .about-focus h2, .about-cta h2 { margin: 0; max-width: 900px; font: 700 clamp(43px, 7vw, 78px)/1.08 var(--font-display); letter-spacing: -3px; }
+.about-hero h1 em, .about-focus h2 em, .about-cta h2 em { color: var(--cyan); font-style: normal; }
+.about-lead { max-width: 700px; margin: 28px 0 0; color: rgba(255,255,255,.73); font-size: 16px; line-height: 1.9; }
+.about-intro { background: #fff; }
+.about-split { display: grid; grid-template-columns: .95fr 1.05fr; gap: 85px; align-items: start; }
+.about-split h2, .about-values h2 { max-width: 520px; color: var(--navy); font-size: clamp(34px, 4.5vw, 52px); }
+.about-split h2 em, .about-values h2 em { color: var(--blue); font-style: normal; }
+.about-copy { padding-top: 28px; color: var(--muted); font-size: 14px; line-height: 1.9; }
+.about-copy p { margin: 0 0 18px; }
+.about-focus { padding: 92px 0 100px; color: #fff; background: var(--navy); }
+.about-focus h2 { margin-bottom: 46px; }
+.about-focus-grid, .about-values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.about-focus-grid article { min-height: 220px; padding: 28px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.035); }
+.about-focus-grid article > span, .about-values-grid article > span { color: var(--cyan); font: 700 11px var(--font-display); }
+.about-focus-grid h3, .about-values-grid h3 { margin: 24px 0 10px; font: 700 19px var(--font-display); }
+.about-focus-grid p, .about-values-grid p { margin: 0; color: rgba(255,255,255,.66); font-size: 13px; line-height: 1.85; }
+.about-values { background: var(--paper); }
+.about-values h2 { margin-bottom: 42px; }
+.about-values-grid article { padding: 26px; border-top: 1px solid #cbd2df; }
+.about-values-grid article > span { color: var(--blue); }
+.about-values-grid h3 { margin-top: 20px; color: var(--navy); }
+.about-values-grid p { color: var(--muted); }
+.about-cta { padding: 88px 0; color: #fff; background: linear-gradient(120deg, #101a35, #172b55); }
+.about-cta > .container > p:not(.eyebrow) { max-width: 620px; color: rgba(255,255,255,.7); line-height: 1.85; }
+.about-cta .button { display: inline-flex; margin-top: 18px; }
+@media (max-width: 680px) {
+  .about-hero { padding: 82px 0 70px; }
+  .about-hero h1, .about-focus h2, .about-cta h2 { letter-spacing: -2px; }
+  .about-lead { font-size: 14px; }
+  .about-split { grid-template-columns: 1fr; gap: 18px; }
+  .about-copy { padding-top: 0; }
+  .about-focus { padding: 72px 0; }
+  .about-focus-grid, .about-values-grid { grid-template-columns: 1fr; }
+  .about-focus h2 { margin-bottom: 32px; }
+  .about-values h2 { margin-bottom: 28px; }
+  .about-cta { padding: 70px 0; }
+}
