@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="Demo konsep website organisasi dan lembaga — contoh website kelembagaan dari BALLACK Digital Studio.">
+  <title>Yayasan Cakrawala Papua — Demo Website Organisasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#102b46;--blue:#1769aa;--sky:#dceefa;--orange:#f0a34a;--paper:#f6f8fa;--white:#fff;--ink:#183149;--muted:#617486;--line:#dce5ec;--sans:"DM Sans",Arial,sans-serif;--display:"Manrope",Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.7 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .demo-bar{padding:9px 16px;text-align:center;background:#fff1dc;color:#744b1d;font-size:10px;font-weight:800;letter-spacing:.11em}.demo-bar a{text-decoration:underline;text-underline-offset:3px}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;color:var(--navy);font:800 15px var(--display);letter-spacing:-.03em}.brand-mark{width:38px;height:38px;display:grid;place-items:center;background:var(--blue);color:white;font:800 17px var(--display);clip-path:polygon(0 0,100% 0,100% 78%,78% 100%,0 100%)}.brand small{display:block;color:#7890a3;font:700 8px var(--sans);letter-spacing:.17em}.nav-links{display:flex;align-items:center;gap:27px;font-size:11px;font-weight:700;color:#526a7e}.nav-links a:hover{color:var(--blue)}.nav-cta{padding:12px 17px;background:var(--navy);color:#fff!important}
+    .hero{position:relative;overflow:hidden;background:var(--navy);color:#fff}.hero:before{content:"";position:absolute;width:620px;height:620px;right:-180px;top:-260px;border:1px solid rgba(255,255,255,.13);border-radius:50%;box-shadow:0 0 0 70px rgba(255,255,255,.035),0 0 0 140px rgba(255,255,255,.025)}.hero:after{content:"";position:absolute;width:320px;height:320px;right:9%;bottom:-230px;border-radius:50%;background:var(--blue);filter:blur(2px);opacity:.65}.hero-inner{position:relative;z-index:1;min-height:600px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;padding-block:78px}.eyebrow{margin:0 0 20px;color:#9fcdf0;font-size:10px;font-weight:800;letter-spacing:.2em}.hero h1{max-width:650px;margin:0;font:800 clamp(43px,5.8vw,72px)/1.08 var(--display);letter-spacing:-.06em}.hero h1 span{color:#8fc7ee}.hero-lead{max-width:500px;margin:24px 0 30px;color:rgba(255,255,255,.72);font-size:14px;line-height:1.9}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:0 19px;font-size:11px;font-weight:800;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-orange{background:var(--orange);color:#172f43}.btn-outline{border:1px solid rgba(255,255,255,.4);color:white}
+    .hero-art{position:relative;min-height:390px;display:grid;place-items:center}.orbit{position:absolute;width:340px;height:340px;border:1px solid rgba(255,255,255,.2);border-radius:50%}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.13);border-radius:50%;inset:28px}.orbit:after{inset:65px}.sun{position:absolute;width:210px;height:210px;right:14%;top:6%;border-radius:50%;background:linear-gradient(140deg,#f8c77e,#e99a40);opacity:.95}.island{position:absolute;z-index:2;width:310px;height:190px;bottom:22px;left:50%;transform:translateX(-50%);border-radius:55% 45% 0 0;background:linear-gradient(155deg,#4b9b9c,#176c78 70%);clip-path:polygon(0 100%,10% 54%,23% 38%,37% 45%,51% 18%,67% 31%,82% 12%,100% 100%)}.island:after{content:"";position:absolute;inset:55% 0 0;background:#124e62}.hero-art-label{position:absolute;z-index:3;left:8px;bottom:0;padding:12px 15px;background:#fff;color:var(--navy);font-size:9px;font-weight:800;letter-spacing:.12em}
+    .stats{position:relative;z-index:3;margin-top:-1px;background:#fff;border-bottom:1px solid var(--line)}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr)}.stat{padding:25px 30px;border-right:1px solid var(--line)}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat strong{display:block;color:var(--blue);font:800 25px var(--display)}.stat span{color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.08em}
+    .section{padding-block:100px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}.section-tag{margin:0 0 13px;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.18em}.section h2{max-width:620px;margin:0;color:var(--navy);font:800 clamp(34px,4.2vw,50px)/1.15 var(--display);letter-spacing:-.05em}.section-head>p{max-width:350px;margin:0;color:var(--muted);font-size:13px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}.about-visual{min-height:370px;position:relative;overflow:hidden;background:linear-gradient(145deg,#d7e9f3,#a9cfe3)}.about-visual:before{content:"";position:absolute;width:280px;height:280px;left:50%;top:55%;transform:translate(-50%,-50%);border:1px solid rgba(16,43,70,.25);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.17),0 0 0 70px rgba(255,255,255,.13)}.about-visual:after{content:"YAYASAN\A CAKRAWALA";white-space:pre;position:absolute;left:25px;bottom:22px;color:var(--navy);font:800 22px/1.1 var(--display);letter-spacing:-.04em}.about-copy{color:var(--muted);font-size:14px}.about-copy p{margin:0 0 18px}.principles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}.principle{padding:15px;background:#fff;border-left:3px solid var(--orange)}.principle b{display:block;color:var(--navy);font-size:12px}.principle span{color:var(--muted);font-size:10px}
+    .programs{background:#eaf2f7}.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.program{min-height:260px;padding:26px;background:#fff;border:1px solid #dce7ee}.program-number{color:#7da9c7;font:800 12px var(--display)}.program-icon{width:42px;height:42px;margin:23px 0 16px;display:grid;place-items:center;background:var(--sky);color:var(--blue);font-size:19px}.program h3{margin:0 0 9px;color:var(--navy);font:800 18px var(--display)}.program p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}
+    .structure-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.person{padding:25px;background:#fff;border:1px solid var(--line);text-align:center}.person-avatar{width:74px;height:74px;margin:0 auto 17px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#d9eaf5,#9fc5dd);color:var(--navy);font:800 22px var(--display)}.person h3{margin:0;color:var(--navy);font:800 15px var(--display)}.person p{margin:4px 0 0;color:var(--muted);font-size:11px}
+    .news{background:var(--navy);color:white}.news .section h2{color:white}.news .section-tag{color:#9fcdf0}.news .section-head>p{color:rgba(255,255,255,.62)}.news-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.news-feature{min-height:300px;position:relative;display:flex;align-items:end;overflow:hidden;padding:28px;background:linear-gradient(145deg,#2d7798,#123e5b)}.news-feature:before{content:"";position:absolute;width:280px;height:280px;right:-20px;top:-65px;border:1px solid rgba(255,255,255,.22);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.06),0 0 0 70px rgba(255,255,255,.04)}.news-feature-content{position:relative;z-index:1}.news-label{color:#f6c77e;font-size:9px;font-weight:800;letter-spacing:.15em}.news-feature h3{max-width:470px;margin:10px 0;font:800 27px/1.2 var(--display)}.news-feature p{max-width:440px;margin:0;color:rgba(255,255,255,.7);font-size:12px}.news-side{display:grid;gap:14px}.news-item{padding:22px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}.news-item span{color:#f6c77e;font-size:9px;font-weight:800;letter-spacing:.12em}.news-item h3{margin:8px 0 0;font:700 16px var(--display)}
+    .contact{padding-block:85px;background:var(--orange)}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}.contact h2{max-width:650px;margin:0;color:var(--navy);font:800 clamp(32px,4.2vw,48px)/1.15 var(--display);letter-spacing:-.05em}.contact p{max-width:330px;color:#654d30;font-size:12px}.contact .btn{background:var(--navy);color:white}
+    footer{padding-block:25px;background:#0a2034;color:rgba(255,255,255,.62);font-size:10px}.foot{display:flex;justify-content:space-between;gap:20px}.foot strong{color:#fff}
+    a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+    @media(max-width:800px){.wrap{width:min(100% - 36px,620px)}.nav{height:70px}.nav-links{gap:12px}.nav-links a:not(.nav-cta){display:none}.hero-inner{grid-template-columns:1fr;gap:20px;padding-block:65px 50px}.hero h1{font-size:clamp(43px,10vw,64px)}.hero-art{min-height:300px}.orbit{width:280px;height:280px}.sun{width:165px;height:165px}.island{width:270px;height:155px}.section{padding-block:72px}.section-head{display:block}.section-head>p{margin-top:18px}.about-grid{grid-template-columns:1fr;gap:30px}.about-visual{min-height:280px}.program-grid{grid-template-columns:1fr 1fr}.structure-grid{grid-template-columns:1fr 1fr}.news-grid{grid-template-columns:1fr}.news-feature{min-height:260px}.contact-inner{display:block}.contact p{margin:20px 0}.foot{flex-direction:column;gap:7px}}
+    @media(max-width:480px){.wrap{width:calc(100% - 30px)}.brand{font-size:13px}.nav-cta{padding:10px 12px;font-size:10px}.hero-inner{padding-block:55px 38px}.hero-art{min-height:255px}.orbit{width:230px;height:230px}.sun{width:130px;height:130px}.island{width:230px;height:130px}.hero-art-label{font-size:8px}.stats-grid{grid-template-columns:1fr 1fr}.stat{padding:17px 12px;border-bottom:1px solid var(--line)}.stat:first-child{padding-left:12px}.stat:last-child{grid-column:1/-1}.stat strong{font-size:22px}.program-grid,.structure-grid,.principles{grid-template-columns:1fr}.program{min-height:0}.news-feature h3{font-size:22px}.contact{padding-block:65px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  </style>
+</head>
+<body>
+  <div class="demo-bar">DEMO WEBSITE · KONSEP FIKTIF — <a href="../../portofolio.html">Kembali ke portofolio BDS</a></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#beranda"><span class="brand-mark">C</span><span>CAKRAWALA PAPUA<small>YAYASAN PENDIDIKAN & KOMUNITAS</small></span></a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#profil">Profil</a><a href="#program">Program</a><a href="#pengurus">Pengurus</a><a href="#kabar">Kabar</a>
+        <a class="nav-cta" href="#kontak">Hubungi Kami ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="beranda">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow">BERSAMA MEMBUKA PELUANG · PAPUA</p>
+          <h1>Ruang tumbuh untuk masa depan <span>yang lebih baik.</span></h1>
+          <p class="hero-lead">Kami percaya setiap anak dan komunitas berhak mendapatkan kesempatan untuk belajar, berkembang, dan mengambil bagian dalam perubahan positif.</p>
+          <div class="actions"><a class="btn btn-orange" href="#program">Jelajahi Program ↗</a><a class="btn btn-outline" href="#profil">Kenali Yayasan</a></div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Ilustrasi konseptual pulau dan matahari sebagai simbol harapan"><div class="orbit"></div><div class="sun"></div><div class="island"></div><div class="hero-art-label">PENDIDIKAN · KOLABORASI · KEMANDIRIAN</div></div>
+      </div>
+    </section>
+    <section class="stats" aria-label="Ringkasan fokus yayasan">
+      <div class="wrap stats-grid">
+        <div class="stat"><strong>01</strong><span>AKSES PENDIDIKAN</span></div>
+        <div class="stat"><strong>02</strong><span>PENGUATAN KOMUNITAS</span></div>
+        <div class="stat"><strong>03</strong><span>PELUANG GENERASI MUDA</span></div>
+      </div>
+    </section>
+    <section class="section" id="profil">
+      <div class="wrap">
+        <div class="section-head"><div><p class="section-tag">01 / TENTANG KAMI</p><h2>Menghubungkan kepedulian dengan aksi nyata.</h2></div><p>Contoh halaman profil lembaga yang menyampaikan identitas, tujuan, dan prinsip kerja secara jelas.</p></div>
+        <div class="about-grid">
+          <div class="about-visual" role="img" aria-label="Ilustrasi grafis identitas Yayasan Cakrawala Papua"></div>
+          <div class="about-copy"><p>Yayasan Cakrawala Papua adalah nama organisasi fiktif yang digunakan untuk demonstrasi website kelembagaan. Dalam contoh ini, yayasan berfokus pada pendidikan, pengembangan kapasitas generasi muda, dan penguatan komunitas.</p><p>Website organisasi dapat menjadi pusat informasi resmi: tempat masyarakat mengenal lembaga, memahami program, melihat susunan pengurus, serta mengikuti kegiatan dan pengumuman terbaru.</p>
+            <div class="principles"><div class="principle"><b>Visi</b><span>Komunitas yang berdaya dan berpengetahuan.</span></div><div class="principle"><b>Misi</b><span>Membuka akses belajar dan kolaborasi.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section programs" id="program">
+      <div class="wrap">
+        <div class="section-head"><div><p class="section-tag">02 / PROGRAM KAMI</p><h2>Fokus pada hal yang membawa manfaat.</h2></div><p>Bagian program dapat digunakan organisasi untuk menjelaskan kegiatan utama, sasaran, dan dampak yang ingin diwujudkan.</p></div>
+        <div class="program-grid">
+          <article class="program"><span class="program-number">PROGRAM 01</span><div class="program-icon" aria-hidden="true">✳</div><h3>Ruang Belajar</h3><p>Kegiatan belajar bersama, literasi, dan pengembangan keterampilan bagi anak serta remaja.</p></article>
+          <article class="program"><span class="program-number">PROGRAM 02</span><div class="program-icon" aria-hidden="true">⌂</div><h3>Komunitas Berdaya</h3><p>Kolaborasi warga untuk mengembangkan potensi lokal dan memperkuat inisiatif komunitas.</p></article>
+          <article class="program"><span class="program-number">PROGRAM 03</span><div class="program-icon" aria-hidden="true">↗</div><h3>Generasi Berkarya</h3><p>Pendampingan ide, kreativitas, dan kepemimpinan bagi generasi muda.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="pengurus">
+      <div class="wrap">
+        <div class="section-head"><div><p class="section-tag">03 / STRUKTUR ORGANISASI</p><h2>Peran yang saling menguatkan.</h2></div><p>Struktur berikut adalah contoh tampilan susunan pengurus. Nama dan jabatan dapat disesuaikan dengan organisasi sebenarnya.</p></div>
+        <div class="structure-grid">
+          <article class="person"><div class="person-avatar">A</div><h3>Andreas Wenda</h3><p>Ketua Yayasan · Contoh</p></article>
+          <article class="person"><div class="person-avatar">M</div><h3>Maria Kogoya</h3><p>Sekretaris · Contoh</p></article>
+          <article class="person"><div class="person-avatar">Y</div><h3>Yohanes Tabuni</h3><p>Bendahara · Contoh</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section news" id="kabar">
+      <div class="wrap">
+        <div class="section-head"><div><p class="section-tag">04 / KABAR & KEGIATAN</p><h2>Cerita kegiatan, tersampaikan dengan baik.</h2></div><p>Publikasi membantu organisasi menyampaikan perkembangan program dan menjaga komunikasi dengan masyarakat.</p></div>
+        <div class="news-grid">
+          <article class="news-feature"><div class="news-feature-content"><span class="news-label">SOROTAN KEGIATAN · CONTOH</span><h3>Belajar bersama, bertumbuh bersama.</h3><p>Contoh artikel kegiatan komunitas yang dapat ditampilkan sebagai berita utama di halaman organisasi.</p></div></article>
+          <div class="news-side"><article class="news-item"><span>PENGUMUMAN · CONTOH</span><h3>Informasi agenda dan kegiatan mendatang</h3></article><article class="news-item"><span>DOKUMENTASI · CONTOH</span><h3>Galeri cerita dari setiap langkah kolaborasi</h3></article></div>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="kontak">
+      <div class="wrap contact-inner"><div><p class="section-tag">05 / HUBUNGI KAMI</p><h2>Kolaborasi baik dimulai dari saling terhubung.</h2></div><div><p>Website lembaga dapat memuat alamat sekretariat, email, WhatsApp, media sosial, dan kanal komunikasi resmi.</p><a class="btn" href="../../portofolio.html">Kembali ke Portofolio BDS ↗</a></div></div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span><strong>YAYASAN CAKRAWALA PAPUA</strong> · DEMO KONSEP FIKTIF</span><span>Contoh website organisasi oleh BALLACK Digital Studio</span></div></footer>
+</body>
+</html>
