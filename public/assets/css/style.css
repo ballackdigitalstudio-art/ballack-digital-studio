@@ -265,3 +265,68 @@ h2 { font-size: clamp(34px, 4.5vw, 52px); }
   .about-values h2 { margin-bottom: 28px; }
   .about-cta { padding: 70px 0; }
 }
+
+/* Portfolio concepts page */
+.portfolio-hero{padding:112px 0 96px;color:#fff;background:radial-gradient(ellipse at 82% 35%,#263e78 0%,transparent 43%),linear-gradient(120deg,#101a35,#14234a 65%,#101a35)}
+.portfolio-hero h1,.portfolio-note h2{margin:0;max-width:900px;font:700 clamp(43px,7vw,78px)/1.08 var(--font-display);letter-spacing:-3px}
+.portfolio-hero h1 em,.portfolio-note h2 em{color:var(--cyan);font-style:normal}
+.portfolio-lead{max-width:690px;margin:28px 0 0;color:rgba(255,255,255,.73);font-size:16px;line-height:1.9}
+.portfolio-intro{background:#fff}
+.portfolio-intro-row{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.portfolio-intro h2{margin:0;color:var(--navy);font-size:clamp(36px,4.5vw,54px);line-height:1.12;letter-spacing:-2px}
+.portfolio-intro h2 em{color:var(--blue);font-style:normal}
+.portfolio-intro-row>p{max-width:520px;margin:0 0 5px;color:var(--muted);font-size:14px;line-height:1.9}
+.portfolio-showcase{padding:0 0 100px;background:#fff}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.portfolio-card{overflow:hidden;border:1px solid #e2e6ee;border-radius:8px;background:#fff}
+.portfolio-preview{min-height:260px;padding:18px;overflow:hidden;position:relative}
+.preview-browser{height:25px;display:flex;align-items:center;gap:5px;padding:0 9px;border-radius:4px 4px 0 0;background:rgba(255,255,255,.88)}
+.preview-browser i{width:5px;height:5px;border-radius:50%;background:#aab4c4}
+.preview-browser span{margin-left:auto;color:#78839a;font:700 7px var(--font-display);letter-spacing:1px}
+.preview-profile{background:linear-gradient(135deg,#101a35,#263e78)}
+.preview-profile-content{min-height:175px;display:flex;align-items:center;gap:22px;padding:24px;background:#f4f6fa}
+.preview-avatar{width:76px;height:76px;display:grid;place-items:center;flex:0 0 auto;border-radius:50%;color:#fff;background:linear-gradient(135deg,#1d3a72,#13a8c2);font:800 30px var(--font-display)}
+.preview-lines{display:grid;gap:9px;flex:1}
+.preview-lines b{height:7px;max-width:100%;border-radius:8px;background:#cbd3e0}
+.preview-lines b:first-child{width:78%;height:12px;background:#263e78}
+.preview-lines b:last-child{width:58%}
+.preview-button{width:75px;height:18px;position:absolute;right:42px;bottom:48px;border-radius:3px;background:#16a9c2}
+.preview-caption,.preview-org-footer,.preview-news-footer,.preview-system-footer{padding:9px 12px;color:rgba(255,255,255,.75);font:700 8px var(--font-display);letter-spacing:1.4px}
+.preview-organization{background:linear-gradient(135deg,#122348,#245b72)}
+.preview-org-head{padding:20px 18px 14px;color:#fff;background:#1a3159}
+.preview-org-head b{display:block;font:800 19px var(--font-display)}
+.preview-org-head span{display:block;margin-top:7px;color:#a9c4d5;font-size:9px}
+.preview-org-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px;padding:13px;background:#edf2f5}
+.preview-org-grid div{height:65px;border-radius:3px;background:linear-gradient(145deg,#d6e0e9,#9db4c8)}
+.preview-org-grid div:first-child{background:linear-gradient(145deg,#3e7290,#1d3d68)}
+.preview-org-footer{background:#1a3159}
+.preview-news{background:#e9edf3}
+.preview-news-head{padding:17px 14px 12px;color:#1a2b4b;background:#fff;font:800 17px var(--font-display);letter-spacing:.6px}
+.preview-news-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:9px;padding:0 12px 12px;background:#fff}
+.preview-news-main,.preview-news-side{display:grid;align-content:start;gap:7px}
+.preview-news-main b,.preview-news-side b{height:65px;background:linear-gradient(135deg,#234b77,#72a2b5)}
+.preview-news-side b{background:linear-gradient(135deg,#9fb4c7,#d4dee7)}
+.preview-news-layout i{height:5px;border-radius:5px;background:#cbd3df}
+.preview-news-footer{color:#53647e;background:#fff}
+.preview-system{background:linear-gradient(135deg,#101a35,#273c67)}
+.preview-dashboard{min-height:155px;display:grid;grid-template-columns:72px 1fr;background:#f3f5f9}
+.preview-sidebar{display:grid;align-content:start;gap:12px;padding:15px 10px;background:#1a2a4b}
+.preview-sidebar b{height:8px;background:#22b4c6;border-radius:5px}
+.preview-sidebar i{height:5px;background:rgba(255,255,255,.32);border-radius:5px}
+.preview-dash-content{padding:13px}
+.preview-dash-content>b{display:block;width:45%;height:9px;margin-bottom:10px;background:#334b72;border-radius:5px}
+.preview-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.preview-stats i{height:28px;border-radius:3px;background:#d4e0eb}
+.preview-chart{height:55px;display:flex;align-items:end;gap:7px;margin-top:8px;padding:7px;background:#e5ebf2}
+.preview-chart i{flex:1;height:35%;background:#19a9c0;border-radius:2px 2px 0 0}
+.preview-chart i:nth-child(2){height:70%}.preview-chart i:nth-child(3){height:48%}.preview-chart i:nth-child(4){height:88%}.preview-chart i:nth-child(5){height:62%}
+.portfolio-card-body{padding:25px 27px 28px}
+.portfolio-type{color:var(--blue);font:700 10px var(--font-display);letter-spacing:1.2px}
+.portfolio-card-body h3{margin:12px 0 9px;color:var(--navy);font:800 22px var(--font-display);letter-spacing:-.5px}
+.portfolio-card-body p{max-width:520px;margin:0;color:var(--muted);font-size:13px;line-height:1.85}
+.portfolio-card-body .text-link{display:inline-flex;margin-top:17px}
+.portfolio-note{padding:90px 0;color:#fff;background:linear-gradient(120deg,#101a35,#172b55)}
+.portfolio-note h2{margin-top:15px}
+.portfolio-note>.container>p:not(.eyebrow){max-width:650px;color:rgba(255,255,255,.7);font-size:14px;line-height:1.9}
+.portfolio-note .button{display:inline-flex;margin-top:15px}
+@media(max-width:680px){.portfolio-hero{padding:82px 0 70px}.portfolio-hero h1,.portfolio-note h2{letter-spacing:-2px}.portfolio-lead{font-size:14px}.portfolio-intro-row{grid-template-columns:1fr;gap:18px}.portfolio-showcase{padding-bottom:72px}.portfolio-grid{grid-template-columns:1fr;gap:18px}.portfolio-preview{min-height:230px}.portfolio-card-body{padding:22px}.portfolio-note{padding:72px 0}}
