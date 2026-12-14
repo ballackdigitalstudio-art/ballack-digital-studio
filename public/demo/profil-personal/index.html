@@ -4,37 +4,39 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17251f">
-  <meta name="description" content="Demo website profil profesional — contoh konsep website profil personal dari BALLACK Digital Studio.">
-  <title>Profil Profesional — Demo BDS</title>
+  <meta name="description" content="BALLACK Digital Studio membantu individu, organisasi, lembaga, dan bisnis membangun website serta solusi digital yang sesuai kebutuhan.">
+  <title>BALLACK Digital Studio — Profil & Solusi Digital</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root{--forest:#17251f;--forest2:#263b30;--sage:#a8b9a2;--cream:#f5f3ed;--paper:#fffefa;--ink:#25332b;--muted:#68736b;--line:#dfe4dc;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
     .demo-bar{padding:9px 16px;text-align:center;background:#e8eee5;color:#425447;font-size:11px;font-weight:700;letter-spacing:.08em}.demo-bar a{text-decoration:underline;text-underline-offset:3px}
-    header{position:sticky;top:0;z-index:20;background:rgba(245,243,237,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(37,51,43,.09)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.wordmark{font:600 16px var(--serif);letter-spacing:.02em}.wordmark span{display:block;margin-top:1px;color:var(--muted);font:700 8px var(--sans);letter-spacing:.22em}.links{display:flex;align-items:center;gap:30px;color:#536057;font-size:12px;font-weight:600}.links a:hover{color:#8a9f83}.nav-cta{padding:11px 16px;border:1px solid #9eae9a;border-radius:2px}
-    .hero{position:relative;overflow:hidden;background:var(--forest);color:#fff}.hero:after{content:"";position:absolute;width:570px;height:570px;right:-90px;top:-170px;border:1px solid rgba(193,211,184,.17);border-radius:50%;box-shadow:0 0 0 65px rgba(193,211,184,.035),0 0 0 130px rgba(193,211,184,.025)}.hero-inner{position:relative;z-index:1;min-height:610px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;padding-block:85px}.kicker{margin:0 0 22px;color:#b9c9ae;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.hero h1{max-width:620px;margin:0;font:500 clamp(48px,6.2vw,78px)/1.08 var(--serif);letter-spacing:-.04em}.hero h1 em{color:#bdcdb2;font-weight:500}.lead{max-width:510px;margin:25px 0 30px;color:rgba(255,255,255,.68);font-size:14px;line-height:1.9}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:0 19px;border:1px solid #a9b99f;font-size:11px;font-weight:700;transition:background .2s,transform .2s}.btn:hover{transform:translateY(-2px)}.btn-light{background:#c4d1ba;color:#1c2b22;border-color:#c4d1ba}.btn-outline{color:#fff;border-color:rgba(255,255,255,.35)}
-    .portrait{position:relative;max-width:420px;width:100%;height:420px;margin-left:auto;background:linear-gradient(145deg,#6f806d,#354a3c 56%,#1e3027);overflow:hidden}.portrait:before{content:"";position:absolute;width:260px;height:330px;left:50%;bottom:-30px;transform:translateX(-50%);border-radius:48% 48% 8% 8%;background:linear-gradient(120deg,#d8c7ad,#9c9b7d 55%,#596e5c);box-shadow:inset -22px 0 45px rgba(26,44,33,.2)}.portrait:after{content:"";position:absolute;width:122px;height:150px;left:50%;top:72px;transform:translateX(-50%);border-radius:48% 48% 44% 44%;background:linear-gradient(110deg,#a96f4e,#d4a17c 58%,#80543f);box-shadow:0 0 0 14px rgba(245,243,237,.08)}.portrait-label{position:absolute;z-index:2;left:20px;bottom:18px;color:#fff;font-size:9px;font-weight:700;letter-spacing:.16em}.portrait-mark{position:absolute;z-index:1;right:20px;top:18px;color:rgba(255,255,255,.65);font:italic 13px var(--serif)}
-    .section{padding-block:100px}.section-kicker{margin:0 0 14px;color:#7b9275;font-size:10px;font-weight:700;letter-spacing:.2em}.section h2{max-width:650px;margin:0;font:500 clamp(34px,4.3vw,52px)/1.18 var(--serif);letter-spacing:-.03em}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:start}.about-copy{padding-top:12px;color:var(--muted);font-size:14px}.about-copy p{margin:0 0 18px}.signature{margin-top:25px;color:var(--forest);font:italic 25px var(--serif)}
-    .focus{background:var(--paper)}.focus-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}.focus-head>p{max-width:330px;margin:0;color:var(--muted);font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{min-height:225px;padding:27px;border:1px solid var(--line);background:#fff}.card small{color:#8a9c82;font-size:10px;font-weight:700;letter-spacing:.14em}.card h3{margin:30px 0 10px;font:600 22px var(--serif)}.card p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}
-    .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:42px}.work{min-height:270px;position:relative;overflow:hidden;background:#d9dfd4}.work:nth-child(2){background:#d5d8ca}.work-art{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 110%,#667b65 0 20%,transparent 21%),linear-gradient(145deg,#e1e4d8,#a7b69e)}.work:nth-child(2) .work-art{background:radial-gradient(ellipse at 50% 115%,#8e9a79 0 23%,transparent 24%),linear-gradient(145deg,#e6e2d5,#b6bba7)}.work-art span{color:rgba(255,255,255,.82);font:500 clamp(30px,4vw,48px) var(--serif);letter-spacing:.04em}.work-caption{position:absolute;left:18px;bottom:16px;padding:7px 10px;background:rgba(255,254,250,.9);color:#435346;font-size:9px;font-weight:700;letter-spacing:.1em}
-    .contact{padding-block:88px;background:var(--forest);color:#fff}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:45px}.contact h2{max-width:590px;margin:0;font:500 clamp(34px,4.5vw,54px)/1.16 var(--serif)}.contact p{max-width:350px;color:rgba(255,255,255,.65);font-size:13px}
+    header{position:sticky;top:0;z-index:20;background:rgba(245,243,237,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(37,51,43,.09)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.wordmark{font:700 16px var(--sans);letter-spacing:.025em}.wordmark span{display:block;margin-top:1px;color:var(--muted);font:700 8px var(--sans);letter-spacing:.22em}.links{display:flex;align-items:center;gap:26px;color:#536057;font-size:12px;font-weight:600}.links a:hover{color:#8a9f83}.nav-cta{padding:11px 16px;border:1px solid #9eae9a;border-radius:2px}
+    .hero{position:relative;overflow:hidden;background:var(--forest);color:#fff}.hero:after{content:"";position:absolute;width:570px;height:570px;right:-90px;top:-170px;border:1px solid rgba(193,211,184,.17);border-radius:50%;box-shadow:0 0 0 65px rgba(193,211,184,.035),0 0 0 130px rgba(193,211,184,.025)}.hero-inner{position:relative;z-index:1;min-height:610px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;padding-block:85px}.kicker{margin:0 0 22px;color:#b9c9ae;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.hero h1{max-width:650px;margin:0;font:500 clamp(48px,6.2vw,78px)/1.08 var(--serif);letter-spacing:-.04em}.hero h1 em{color:#bdcdb2;font-weight:500}.lead{max-width:530px;margin:25px 0 30px;color:rgba(255,255,255,.72);font-size:14px;line-height:1.9}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:0 19px;border:1px solid #a9b99f;font-size:11px;font-weight:700;transition:background .2s,transform .2s}.btn:hover{transform:translateY(-2px)}.btn-light{background:#c4d1ba;color:#1c2b22;border-color:#c4d1ba}.btn-outline{color:#fff;border-color:rgba(255,255,255,.35)}
+    .brand-art{position:relative;max-width:430px;width:100%;height:420px;margin-left:auto;display:grid;place-items:center;background:linear-gradient(145deg,#6f806d,#354a3c 56%,#1e3027);overflow:hidden}.brand-art:before{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(255,255,255,.24);border-radius:50%;box-shadow:0 0 0 34px rgba(255,255,255,.035),0 0 0 70px rgba(255,255,255,.025)}.brand-monogram{position:relative;z-index:1;color:#f5f3ed;font:600 118px/.9 var(--serif);letter-spacing:-.09em}.brand-caption{position:absolute;z-index:2;left:22px;bottom:18px;color:#fff;font-size:9px;font-weight:700;letter-spacing:.16em}.brand-note{position:absolute;z-index:2;right:20px;top:18px;color:rgba(255,255,255,.72);font:italic 13px var(--serif)}
+    .section{padding-block:100px}.section-kicker{margin:0 0 14px;color:#7b9275;font-size:10px;font-weight:700;letter-spacing:.2em}.section h2{max-width:700px;margin:0;font:500 clamp(34px,4.3vw,52px)/1.18 var(--serif);letter-spacing:-.03em}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:start}.about-copy{padding-top:12px;color:var(--muted);font-size:14px}.about-copy p{margin:0 0 18px}.signature{margin-top:25px;color:var(--forest);font:600 18px var(--sans);letter-spacing:.04em}
+    .focus{background:var(--paper)}.focus-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}.focus-head>p{max-width:350px;margin:0;color:var(--muted);font-size:13px}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{min-height:205px;padding:27px;border:1px solid var(--line);background:#fff}.card small{color:#8a9c82;font-size:10px;font-weight:700;letter-spacing:.14em}.card h3{margin:25px 0 10px;font:600 22px var(--serif)}.card p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}
+    .process{background:#e9ede5}.process-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:42px}.step{padding:22px 17px;background:rgba(255,255,255,.68);border-top:2px solid #9cad94}.step span{color:#84977c;font-size:10px;font-weight:700;letter-spacing:.15em}.step h3{margin:18px 0 9px;font:600 18px var(--serif)}.step p{margin:0;color:var(--muted);font-size:11px;line-height:1.8}
+    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}.work{min-height:230px;position:relative;overflow:hidden;background:#d9dfd4;display:flex;flex-direction:column;justify-content:space-between;padding:22px}.work:nth-child(2){background:#d5d8ca}.work:nth-child(3){background:#d9dedb}.work-art{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 110%,#667b65 0 20%,transparent 21%),linear-gradient(145deg,#e1e4d8,#a7b69e)}.work:nth-child(2) .work-art{background:radial-gradient(ellipse at 50% 115%,#8e9a79 0 23%,transparent 24%),linear-gradient(145deg,#e6e2d5,#b6bba7)}.work:nth-child(3) .work-art{background:radial-gradient(ellipse at 50% 110%,#526b61 0 23%,transparent 24%),linear-gradient(145deg,#e4e8e2,#aabbb0)}.work-art span{color:rgba(255,255,255,.9);font:500 clamp(24px,3vw,35px) var(--serif);letter-spacing:.02em}.work-caption{position:relative;z-index:1;align-self:flex-start;padding:7px 10px;background:rgba(255,254,250,.9);color:#435346;font-size:9px;font-weight:700;letter-spacing:.1em}.work-link{position:relative;z-index:1;align-self:flex-end;padding:8px 11px;background:var(--forest);color:#fff;font-size:10px;font-weight:700}
+    .contact{padding-block:88px;background:var(--forest);color:#fff}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:45px}.contact h2{max-width:590px;margin:0;font:500 clamp(34px,4.5vw,54px)/1.16 var(--serif)}.contact p{max-width:360px;color:rgba(255,255,255,.68);font-size:13px}.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.contact-actions .btn{min-height:44px}
     footer{padding-block:25px;background:#111d17;color:rgba(255,255,255,.56);font-size:10px}.foot{display:flex;justify-content:space-between;gap:20px}
-    a:focus-visible,button:focus-visible{outline:2px solid #78946f;outline-offset:4px}
-    @media(max-width:760px){.wrap{width:min(100% - 36px,560px)}.nav{height:68px}.links{gap:14px}.links a:not(.nav-cta){display:none}.hero-inner{grid-template-columns:1fr;gap:38px;padding-block:72px 55px}.hero h1{font-size:clamp(46px,12vw,66px)}.portrait{height:340px;max-width:390px;margin:0 auto}.section{padding-block:72px}.about-grid{grid-template-columns:1fr;gap:20px}.focus-head{display:block}.focus-head>p{margin-top:18px}.cards{grid-template-columns:1fr}.card{min-height:0}.card h3{margin-top:20px}.work-grid{grid-template-columns:1fr}.work{min-height:230px}.contact-inner{display:block}.contact p{margin:22px 0}.foot{flex-direction:column;gap:6px}}
-    @media(max-width:380px){.wrap{width:calc(100% - 30px)}.nav-cta{padding:9px 11px;font-size:10px}.hero h1{font-size:43px}.portrait{height:300px}}
+    a:focus-visible{outline:2px solid #78946f;outline-offset:4px}
+    @media(max-width:900px){.process-grid{grid-template-columns:repeat(3,1fr)}.work-grid{grid-template-columns:1fr 1fr}.work:last-child{grid-column:1/-1}}
+    @media(max-width:760px){.wrap{width:min(100% - 36px,560px)}.nav{height:68px}.links{gap:14px}.links a:not(.nav-cta){display:none}.hero-inner{grid-template-columns:1fr;gap:38px;padding-block:72px 55px}.hero h1{font-size:clamp(46px,12vw,66px)}.brand-art{height:340px;max-width:390px;margin:0 auto}.brand-monogram{font-size:100px}.section{padding-block:72px}.about-grid{grid-template-columns:1fr;gap:20px}.focus-head{display:block}.focus-head>p{margin-top:18px}.cards{grid-template-columns:1fr}.card{min-height:0}.card h3{margin-top:20px}.process-grid{grid-template-columns:1fr 1fr}.work-grid{grid-template-columns:1fr}.work:last-child{grid-column:auto}.work{min-height:210px}.contact-inner{display:block}.contact p{margin:22px 0}.foot{flex-direction:column;gap:6px}}
+    @media(max-width:420px){.wrap{width:calc(100% - 30px)}.nav-cta{padding:9px 11px;font-size:10px}.hero h1{font-size:43px}.brand-art{height:300px}.brand-monogram{font-size:86px}.process-grid{grid-template-columns:1fr}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
   </style>
 </head>
 <body>
-  <div class="demo-bar">DEMO WEBSITE · KONSEP FIKTIF <span aria-hidden="true">—</span> <a href="../../portofolio.html">Kembali ke portofolio BDS</a></div>
+  <div class="demo-bar">PROFIL STUDIO · DEMO 1 <span aria-hidden="true">—</span> <a href="../../portofolio.html">Kembali ke portofolio BDS</a></div>
   <header>
     <div class="wrap nav">
-      <a class="wordmark" href="#beranda">AURELIA<span>PERSONAL PROFILE</span></a>
+      <a class="wordmark" href="#beranda">BALLACK DIGITAL STUDIO<span>WEBSITE · DIGITAL SOLUTIONS</span></a>
       <nav class="links" aria-label="Navigasi utama">
-        <a href="#tentang">Tentang</a><a href="#keahlian">Keahlian</a><a href="#karya">Karya</a>
-        <a class="nav-cta" href="#kontak">Hubungi Saya ↗</a>
+        <a href="#tentang">Tentang</a><a href="#layanan">Layanan</a><a href="#proses">Cara Kerja</a><a href="#portofolio">Portofolio</a>
+        <a class="nav-cta" href="#kontak">Diskusikan Proyek ↗</a>
       </nav>
     </div>
   </header>
@@ -42,43 +44,65 @@
     <section class="hero" id="beranda">
       <div class="wrap hero-inner">
         <div>
-          <p class="kicker">Arsitek Lanskap · Kreator Ruang</p>
-          <h1>Menghadirkan ruang yang <em>bercerita.</em></h1>
-          <p class="lead">Saya percaya setiap ruang memiliki potensi untuk tumbuh menjadi tempat yang bermakna. Saya merancang lanskap yang menyatukan alam, fungsi, dan pengalaman manusia.</p>
-          <div class="actions"><a class="btn btn-light" href="#karya">Jelajahi Karya <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="#tentang">Kenali Saya</a></div>
+          <p class="kicker">Studio Pengembangan Website & Solusi Digital</p>
+          <h1>Mengubah gagasan menjadi <em>pengalaman digital.</em></h1>
+          <p class="lead">BALLACK Digital Studio membantu individu, organisasi, lembaga, dan bisnis membangun kehadiran digital melalui website yang dirancang sesuai tujuan dan kebutuhan.</p>
+          <div class="actions"><a class="btn btn-light" href="#layanan">Jelajahi Layanan ↗</a><a class="btn btn-outline" href="#tentang">Kenali BDS</a></div>
         </div>
-        <div class="portrait" role="img" aria-label="Ilustrasi abstrak sosok profesional"><span class="portrait-mark">Selected profile concept</span><span class="portrait-label">DESIGN · NATURE · PLACE</span></div>
+        <div class="brand-art" role="img" aria-label="Monogram BDS sebagai identitas BALLACK Digital Studio"><span class="brand-note">Ideas into digital experiences</span><span class="brand-monogram">BDS</span><span class="brand-caption">BUILD · DESIGN · SOLVE</span></div>
       </div>
     </section>
     <section class="section" id="tentang">
       <div class="wrap about-grid">
-        <div><p class="section-kicker">01 / TENTANG SAYA</p><h2>Membangun hubungan antara manusia dan ruang.</h2></div>
-        <div class="about-copy"><p>Saya Aurelia, seorang arsitek lanskap dalam konsep demonstrasi ini. Ketertarikan saya berada pada bagaimana ruang terbuka dapat memberi manfaat, menghadirkan ketenangan, dan memperkuat karakter sebuah lingkungan.</p><p>Melalui pendekatan yang kolaboratif, setiap gagasan dimulai dengan memahami kebutuhan, konteks, dan cerita di balik sebuah tempat.</p><div class="signature">Aurelia.</div></div>
-      </div>
-    </section>
-    <section class="section focus" id="keahlian">
-      <div class="wrap">
-        <div class="focus-head"><div><p class="section-kicker">02 / BIDANG KEAHLIAN</p><h2>Hal yang saya kerjakan.</h2></div><p>Ruang lingkup berikut merupakan contoh konten yang dapat disesuaikan dengan profil dan profesi pemilik website.</p></div>
-        <div class="cards">
-          <article class="card"><small>01 — PLANNING</small><h3>Perencanaan Lanskap</h3><p>Menyusun konsep ruang luar yang mempertimbangkan fungsi, lingkungan, dan kebutuhan penggunanya.</p></article>
-          <article class="card"><small>02 — DESIGN</small><h3>Desain Ruang</h3><p>Mengembangkan komposisi ruang, vegetasi, material, dan suasana yang memiliki karakter.</p></article>
-          <article class="card"><small>03 — COLLABORATION</small><h3>Kolaborasi Proyek</h3><p>Bekerja bersama berbagai disiplin untuk mewujudkan ruang yang relevan dan berkelanjutan.</p></article>
+        <div><p class="section-kicker">01 / TENTANG BDS</p><h2>Studio digital yang berangkat dari kebutuhan nyata.</h2></div>
+        <div class="about-copy">
+          <p><strong>BALLACK Digital Studio (BDS)</strong> adalah studio pengembangan website dan solusi digital. BDS hadir untuk membantu gagasan, identitas, layanan, dan aktivitas sebuah usaha atau organisasi tampil lebih terstruktur serta mudah dijangkau melalui media digital.</p>
+          <p>Kami percaya website bukan sekadar tampilan di internet. Website perlu memiliki tujuan yang jelas, informasi yang mudah dipahami, pengalaman penggunaan yang nyaman, dan fondasi yang dapat dikembangkan sesuai kebutuhan.</p>
+          <p>Setiap proyek dimulai dengan memahami siapa yang akan menggunakannya dan masalah apa yang ingin diselesaikan. Dari sana, konsep dan fitur disusun agar hasil akhirnya relevan dengan kebutuhan pemilik website.</p>
+          <div class="signature">BALLACK Digital Studio</div>
         </div>
       </div>
     </section>
-    <section class="section" id="karya">
+    <section class="section focus" id="layanan">
       <div class="wrap">
-        <p class="section-kicker">03 / PILIHAN KARYA</p><h2>Ruang, proses, dan kemungkinan.</h2>
+        <div class="focus-head"><div><p class="section-kicker">02 / APA YANG BDS KERJAKAN</p><h2>Solusi digital untuk berbagai kebutuhan.</h2></div><p>Ruang lingkup pengembangan BDS mencakup website informatif hingga sistem digital yang membantu aktivitas dan pengelolaan.</p></div>
+        <div class="cards">
+          <article class="card"><small>01 — PERSONAL</small><h3>Website Profil Personal</h3><p>Bangun identitas profesional secara online melalui profil, pengalaman, keahlian, karya, dan informasi kontak dalam satu website.</p></article>
+          <article class="card"><small>02 — ORGANIZATION</small><h3>Website Organisasi & Lembaga</h3><p>Sajikan profil, visi-misi, struktur, program, kegiatan, dan informasi resmi organisasi dengan lebih teratur.</p></article>
+          <article class="card"><small>03 — INFORMATION</small><h3>Portal Informasi & Publikasi</h3><p>Kelola penyampaian berita, artikel, pengumuman, dan informasi komunitas melalui portal yang mudah diakses pembaca.</p></article>
+          <article class="card"><small>04 — SYSTEM</small><h3>Sistem Informasi</h3><p>Rancang dashboard dan alur pengelolaan data untuk membantu administrasi, pencatatan, pemantauan, dan penyusunan laporan.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section process" id="proses">
+      <div class="wrap">
+        <p class="section-kicker">03 / BAGAIMANA BDS BEKERJA</p><h2>Proses yang jelas, dari ide hingga online.</h2>
+        <div class="process-grid">
+          <article class="step"><span>LANGKAH 01</span><h3>Diskusi Kebutuhan</h3><p>Mendengarkan tujuan, kebutuhan pengguna, referensi, dan ruang lingkup proyek.</p></article>
+          <article class="step"><span>LANGKAH 02</span><h3>Perencanaan</h3><p>Menyusun struktur halaman, prioritas informasi, fitur, dan arah desain.</p></article>
+          <article class="step"><span>LANGKAH 03</span><h3>Desain & Pengembangan</h3><p>Membangun tampilan dan fungsi website berdasarkan konsep yang disepakati.</p></article>
+          <article class="step"><span>LANGKAH 04</span><h3>Peninjauan</h3><p>Meninjau hasil bersama, menguji tampilan, dan menyelesaikan penyesuaian sesuai kesepakatan.</p></article>
+          <article class="step"><span>LANGKAH 05</span><h3>Peluncuran</h3><p>Menyiapkan website untuk dipublikasikan dan menjelaskan hal-hal penting setelah peluncuran.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="portofolio">
+      <div class="wrap">
+        <p class="section-kicker">04 / CONTOH PENGEMBANGAN</p><h2>Lihat bagaimana ide diwujudkan.</h2>
         <div class="work-grid">
-          <article class="work"><div class="work-art"><span>Green Courtyard</span></div><span class="work-caption">KONSEP TAMAN · 2025</span></article>
-          <article class="work"><div class="work-art"><span>Open Space</span></div><span class="work-caption">KONSEP RUANG PUBLIK · 2025</span></article>
+          <article class="work"><div class="work-art"><span>Organization</span></div><span class="work-caption">DEMO 2 · WEBSITE ORGANISASI</span><a class="work-link" href="../organisasi-lembaga/" target="_blank" rel="noopener noreferrer">Lihat Demo ↗</a></article>
+          <article class="work"><div class="work-art"><span>BDS News</span></div><span class="work-caption">DEMO 3 · PORTAL INFORMASI</span><a class="work-link" href="../portal-informasi/" target="_blank" rel="noopener noreferrer">Lihat Demo ↗</a></article>
+          <article class="work"><div class="work-art"><span>RuangKelola</span></div><span class="work-caption">DEMO 4 · SISTEM INFORMASI</span><a class="work-link" href="../sistem-informasi/" target="_blank" rel="noopener noreferrer">Lihat Demo ↗</a></article>
         </div>
       </div>
     </section>
     <section class="contact" id="kontak">
-      <div class="wrap contact-inner"><div><p class="section-kicker">04 / MARI TERHUBUNG</p><h2>Setiap ide baik dimulai dari sebuah percakapan.</h2></div><div><p>Bagian kontak pada website profil dapat dihubungkan ke email, WhatsApp, atau kanal profesional pemilik website.</p><a class="btn btn-light" href="../../portofolio.html">Kembali ke BDS ↗</a></div></div>
+      <div class="wrap contact-inner">
+        <div><p class="section-kicker">05 / MULAI BERSAMA BDS</p><h2>Punya gagasan website? Mari kita diskusikan.</h2></div>
+        <div><p>Ceritakan kebutuhan dan tujuan Anda. BDS akan membantu membahas kemungkinan solusi digital yang sesuai dengan kebutuhan proyek.</p><div class="contact-actions"><a class="btn btn-light" href="https://wa.me/628218852545" target="_blank" rel="noopener noreferrer">Hubungi via WhatsApp ↗</a><a class="btn btn-outline" href="mailto:ballackdigitalstudio@gmail.com">Kirim Email ↗</a></div></div>
+      </div>
     </section>
   </main>
-  <footer><div class="wrap foot"><span>DEMO KONSEP WEBSITE PROFIL PERSONAL</span><span>Dirancang sebagai contoh oleh BALLACK Digital Studio</span></div></footer>
+  <footer><div class="wrap foot"><span>© BALLACK DIGITAL STUDIO</span><span>Website & Digital Solutions · Demo Profil Studio</span></div></footer>
 </body>
 </html>
