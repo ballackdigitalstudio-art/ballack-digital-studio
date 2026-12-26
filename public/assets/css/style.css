@@ -68,7 +68,7 @@ h1 em,h2 em{font-style:normal;color:#075AB8}
 /* Secondary page heroes use an identity emblem instead of empty decorative rings. */
 .about-hero,.services-hero,.portfolio-hero{min-height:590px;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding-block:90px}
 .about-hero .container,.services-hero .container,.portfolio-hero .container{position:relative;z-index:2;width:min(1280px,calc(100% - 10vw));margin-inline:auto}
-.about-hero .container:after,.services-hero .container:after,.portfolio-hero .container:after{content:"";position:absolute;right:3%;top:50%;width:min(28vw,360px);aspect-ratio:1;transform:translateY(-50%);background:url("../images/ballack-symbol-neon.svg") center/contain no-repeat;filter:drop-shadow(0 0 22px rgba(8,123,255,.35));opacity:.94;pointer-events:none}
+.about-hero .container:after,.services-hero .container:after,.portfolio-hero .container:after{content:"";position:absolute;right:3%;top:50%;width:min(28vw,360px);aspect-ratio:1;transform:translateY(-50%);background:url("../images/ballack-logo-neon.png") center/contain no-repeat;filter:drop-shadow(0 0 22px rgba(8,123,255,.35));opacity:.94;pointer-events:none}
 .about-hero h1,.services-hero h1,.portfolio-hero h1{max-width:780px;font-size:clamp(48px,5.5vw,76px);margin:26px 0}
 .about-lead,.portfolio-lead,.services-hero .container>p:last-child{max-width:680px;font-size:16px;line-height:1.9;color:#123D62}
 .about-hero:before,.services-hero:before,.portfolio-hero:before{right:7%;width:min(38vw,500px)}
@@ -166,7 +166,7 @@ body:after{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;b
 .hero-copy{color:#0B3457}
 .hero-grid{opacity:.26;background-size:72px 72px}
 .about-hero,.services-hero,.portfolio-hero,.service-page-hero{min-height:620px}
-.about-hero .container:after{width:min(35vw,450px);background-image:url("../images/ballack-logo-neon.svg");filter:drop-shadow(0 16px 32px rgba(0,52,132,.28)) drop-shadow(0 0 28px rgba(32,217,255,.4))}
+.about-hero .container:after{width:min(35vw,450px);background-image:url("../images/ballack-logo-neon.png");filter:drop-shadow(0 16px 32px rgba(0,52,132,.28)) drop-shadow(0 0 28px rgba(32,217,255,.4))}
 .services-hero .container:after{width:min(39vw,500px);height:min(33vw,420px);aspect-ratio:auto;border-radius:34px;background:linear-gradient(145deg,rgba(3,45,111,.96),rgba(8,123,255,.72));border:1px solid rgba(255,255,255,.65);box-shadow:0 25px 65px rgba(0,53,132,.25),inset 0 1px rgba(255,255,255,.4);background-image:linear-gradient(145deg,rgba(3,45,111,.96),rgba(8,123,255,.72));}
 .services-hero .container:before{content:"</>";position:absolute;z-index:4;right:12%;top:50%;transform:translateY(-50%) rotate(-8deg);font:900 clamp(90px,13vw,180px)/1 var(--display);letter-spacing:-.1em;color:#E9FCFF;text-shadow:0 0 12px #20D9FF,0 0 35px #087BFF;pointer-events:none}
 .portfolio-hero .container:after{width:min(39vw,500px);height:min(34vw,430px);aspect-ratio:auto;border-radius:22px;background:linear-gradient(145deg,rgba(5,42,95,.92),rgba(8,123,255,.68));border:1px solid rgba(255,255,255,.6);box-shadow:0 25px 60px rgba(0,55,130,.26);background-image:linear-gradient(145deg,rgba(5,42,95,.92),rgba(8,123,255,.68))}
@@ -281,7 +281,7 @@ body{isolation:isolate}
 .site-nav a[aria-current="page"]{color:#FFFFFF;text-shadow:0 0 12px rgba(32,217,255,.72)}
 .site-nav a[aria-current="page"]:not(.nav-cta)::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;border-radius:2px;background:#20D9FF;box-shadow:0 0 10px rgba(32,217,255,.85)}
 .site-nav .nav-cta[aria-current="page"]{background:rgba(32,217,255,.2);border-color:#8EF1FF;box-shadow:0 0 0 1px rgba(32,217,255,.18),0 0 18px rgba(32,217,255,.2)}
-.about-hero .container:after{background-image:url("../images/ballack-symbol-neon.svg");width:min(28vw,360px);filter:drop-shadow(0 0 20px rgba(8,123,255,.32))}
+.about-hero .container:after{background-image:url("../images/ballack-logo-neon.png");width:min(28vw,360px);filter:drop-shadow(0 0 20px rgba(8,123,255,.32))}
 @media(max-width:720px){.site-nav a[aria-current="page"]:not(.nav-cta)::after{left:4px;right:auto;width:32px;bottom:6px}}
 
 
