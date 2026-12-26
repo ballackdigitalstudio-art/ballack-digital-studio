@@ -283,3 +283,70 @@ body{isolation:isolate}
 .site-nav .nav-cta[aria-current="page"]{background:rgba(32,217,255,.2);border-color:#8EF1FF;box-shadow:0 0 0 1px rgba(32,217,255,.18),0 0 18px rgba(32,217,255,.2)}
 .about-hero .container:after{background-image:url("../images/ballack-symbol-neon.svg");width:min(28vw,360px);filter:drop-shadow(0 0 20px rgba(8,123,255,.32))}
 @media(max-width:720px){.site-nav a[aria-current="page"]:not(.nav-cta)::after{left:4px;right:auto;width:32px;bottom:6px}}
+
+
+/* Contact cards: labels share a top baseline; contact details share a bottom baseline. */
+.contact-details{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,280px));
+  align-items:stretch;
+  gap:24px;
+  max-width:584px;
+}
+.contact-details>p{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  min-width:0;
+  min-height:224px;
+  margin:0;
+  padding:20px 22px 18px;
+  border-left:2px solid #087BFF;
+  border-radius:0 10px 10px 0;
+  background:rgba(8,123,255,.12);
+  backdrop-filter:blur(9px);
+}
+.contact-details>p>span{
+  display:block;
+  min-height:22px;
+  font-size:12px;
+  line-height:1.5;
+  font-weight:700;
+  letter-spacing:.06em;
+}
+.contact-details .contact-link{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:flex-end;
+  gap:10px;
+  width:100%;
+  min-width:0;
+  margin-top:auto;
+  color:#06264A;
+}
+.contact-details .contact-icon{
+  display:block;
+  width:32px!important;
+  height:32px!important;
+  flex:none;
+  fill:currentColor;
+  color:#087BFF;
+}
+.contact-details .contact-value{
+  display:block;
+  max-width:100%;
+  font-size:14px;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+@media(max-width:720px){
+  .contact-details{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:none}
+  .contact-details>p{min-height:184px;padding:16px 14px}
+  .contact-details .contact-icon{width:28px!important;height:28px!important}
+  .contact-details .contact-value{font-size:12px}
+}
+@media(max-width:420px){
+  .contact-details{grid-template-columns:1fr}
+  .contact-details>p{min-height:150px}
+}
