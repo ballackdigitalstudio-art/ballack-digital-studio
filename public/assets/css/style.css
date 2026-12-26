@@ -251,3 +251,23 @@ body{isolation:isolate}
 .site-header.is-scrolled{background:rgba(4,66,137,.97);box-shadow:0 12px 34px rgba(0,45,105,.2)}
 @media(max-width:720px){.ambient-aurora{width:100vw;filter:blur(58px);opacity:.36}.ambient-particle:nth-child(3n){display:none}.hero-logo{animation:float 9s ease-in-out infinite}}
 @media(prefers-reduced-motion:reduce){.ambient-aurora,.ambient-particle,.hero-logo,.hero-orbit.orbit-one,.hero-orbit.orbit-two{animation:none!important}.ambient-scene{display:none}.site-header{transition:none}}
+
+
+/* Contact channel refinement: compact icons, aligned typography, balanced cards */
+.contact-page-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(32px,6vw,76px);align-items:center}
+.contact-page-links{width:100%;max-width:720px;gap:16px}
+.contact-channel{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:18px;min-height:132px;padding:22px 24px;border-radius:14px}
+.contact-channel .channel-icon{width:56px;height:56px;min-width:56px;max-width:56px;min-height:56px;display:grid;place-items:center;font-size:26px;line-height:1}
+.contact-channel .channel-icon img,.contact-channel .channel-icon svg{display:block;width:38px!important;height:38px!important;max-width:38px;max-height:38px;object-fit:contain}
+.contact-channel>span:last-child{display:block;min-width:0}
+.contact-channel small{font-size:10px;line-height:1.4;letter-spacing:.16em;margin-bottom:6px}
+.contact-channel strong{display:block;font-size:clamp(14px,1.15vw,17px);line-height:1.45;margin:0 0 7px;overflow-wrap:anywhere;word-break:normal}
+.contact-channel em{font-size:12px;line-height:1.5}
+.contact-channel:hover{transform:translateY(-3px)}
+@media(max-width:720px){
+ .contact-page-grid{grid-template-columns:1fr;gap:30px}
+ .contact-page-links{max-width:none;gap:12px}
+ .contact-channel{grid-template-columns:52px minmax(0,1fr);min-height:104px;padding:17px 18px;gap:14px}
+ .contact-channel .channel-icon{width:48px;height:48px;min-width:48px;max-width:48px;min-height:48px;font-size:23px}
+ .contact-channel .channel-icon img,.contact-channel .channel-icon svg{width:32px!important;height:32px!important;max-width:32px;max-height:32px}
+}
