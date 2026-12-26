@@ -85,3 +85,17 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
     window.addEventListener("scroll", updateHeader, {passive:true});
   }
 })();
+
+
+// Keep the active navigation item in sync with the actual page URL.
+(() => {
+  const currentFile = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
+  const navLinks = document.querySelectorAll(".site-nav a[href]");
+  navLinks.forEach(link => {
+    const target = new URL(link.getAttribute("href"), window.location.href);
+    const targetFile = (target.pathname.split("/").pop() || "index.html").toLowerCase();
+    const isCurrent = targetFile === currentFile && !target.hash;
+    if (isCurrent) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  });
+})();
