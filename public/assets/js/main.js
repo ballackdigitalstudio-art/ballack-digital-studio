@@ -46,3 +46,42 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   }, { threshold: 0.12, rootMargin: "0px 0px -36px 0px" });
   revealItems.forEach(item => revealObserver.observe(item));
 }
+
+
+// BDS atmospheric motion: decorative only, accessible, and intentionally lightweight.
+(() => {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion) return;
+
+  const scene = document.createElement("div");
+  scene.className = "ambient-scene";
+  scene.setAttribute("aria-hidden", "true");
+  scene.innerHTML = '<div class="ambient-aurora ambient-aurora--one"></div><div class="ambient-aurora ambient-aurora--two"></div><div class="ambient-particles"></div>';
+  document.body.prepend(scene);
+
+  const particleLayer = scene.querySelector(".ambient-particles");
+  const particlePositions = [
+    [8,24,3,18,0],[17,72,2,23,3],[26,42,3,20,7],[35,84,2,25,2],
+    [44,18,2,22,9],[53,64,3,19,5],[62,34,2,24,1],[71,78,3,21,8],
+    [80,25,2,26,4],[91,57,3,20,10],[13,91,2,24,12],[31,12,2,22,6],
+    [48,92,3,25,11],[67,9,2,21,13],[86,88,2,23,14],[96,16,2,26,15],
+    [5,55,2,20,16],[58,48,2,24,17]
+  ];
+  particlePositions.forEach(([x,y,size,duration,delay]) => {
+    const particle = document.createElement("span");
+    particle.className = "ambient-particle";
+    particle.style.setProperty("--x", x + "%");
+    particle.style.setProperty("--y", y + "%");
+    particle.style.setProperty("--size", size + "px");
+    particle.style.setProperty("--duration", duration + "s");
+    particle.style.setProperty("--delay", -delay + "s");
+    particleLayer.appendChild(particle);
+  });
+
+  const header = document.querySelector(".site-header");
+  if (header) {
+    const updateHeader = () => header.classList.toggle("is-scrolled", window.scrollY > 24);
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, {passive:true});
+  }
+})();
