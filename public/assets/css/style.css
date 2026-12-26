@@ -271,3 +271,15 @@ body{isolation:isolate}
  .contact-channel .channel-icon{width:48px;height:48px;min-width:48px;max-width:48px;min-height:48px;font-size:23px}
  .contact-channel .channel-icon img,.contact-channel .channel-icon svg{width:32px!important;height:32px!important;max-width:32px;max-height:32px}
 }
+
+
+/* Navigation and identity corrections */
+.ambient-scene{z-index:-1}
+.ambient-scene~*{position:initial}
+.site-header{position:sticky;top:0;z-index:100}
+.site-nav a{position:relative;display:inline-flex;align-items:center;min-height:42px}
+.site-nav a[aria-current="page"]{color:#FFFFFF;text-shadow:0 0 12px rgba(32,217,255,.72)}
+.site-nav a[aria-current="page"]:not(.nav-cta)::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;border-radius:2px;background:#20D9FF;box-shadow:0 0 10px rgba(32,217,255,.85)}
+.site-nav .nav-cta[aria-current="page"]{background:rgba(32,217,255,.2);border-color:#8EF1FF;box-shadow:0 0 0 1px rgba(32,217,255,.18),0 0 18px rgba(32,217,255,.2)}
+.about-hero .container:after{background-image:url("../images/ballack-symbol-neon.svg");width:min(28vw,360px);filter:drop-shadow(0 0 20px rgba(8,123,255,.32))}
+@media(max-width:720px){.site-nav a[aria-current="page"]:not(.nav-cta)::after{left:4px;right:auto;width:32px;bottom:6px}}
