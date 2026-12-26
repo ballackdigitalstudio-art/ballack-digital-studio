@@ -275,7 +275,7 @@ body{isolation:isolate}
 
 /* Navigation and identity corrections */
 .ambient-scene{z-index:-1}
-.ambient-scene~*{position:initial}
+
 .site-header{position:sticky;top:0;z-index:100}
 .site-nav a{position:relative;display:inline-flex;align-items:center;min-height:42px}
 .site-nav a[aria-current="page"]{color:#FFFFFF;text-shadow:0 0 12px rgba(32,217,255,.72)}
