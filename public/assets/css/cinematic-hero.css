@@ -74,3 +74,28 @@
 @media(prefers-reduced-motion:reduce){
   .hero-symbol{transform:none}
 }
+
+
+/* Quiet BDS signature: small corner detail, never competing with the hero message. */
+.hero-symbol{
+  right:clamp(22px,3.5vw,54px);
+  bottom:22px;
+  font-size:clamp(38px,5.2vw,68px);
+  letter-spacing:.09em;
+  padding-left:.09em;
+  color:rgba(32,217,255,.075);
+  -webkit-text-stroke:.6px rgba(91,226,255,.16);
+  text-shadow:0 0 18px rgba(32,217,255,.08);
+  transform:none;
+}
+@media(max-width:720px){
+  .hero-symbol{
+    left:22px;
+    right:auto;
+    bottom:14px;
+    font-size:42px;
+    letter-spacing:.08em;
+    padding-left:.08em;
+    transform:none;
+  }
+}
