@@ -33,4 +33,40 @@
       button.textContent = expanded ? "Lihat detail proyek" : "Tutup detail proyek";
     });
   });
+
+
+  // Load a real project website only after the visitor explicitly opens its preview.
+  document.querySelectorAll("[data-live-preview]").forEach((button) => {
+    const panel = document.getElementById(button.getAttribute("aria-controls"));
+    const frame = panel?.querySelector("[data-preview-frame]");
+    if (!panel || !frame) return;
+
+    button.addEventListener("click", () => {
+      const expanded = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!expanded));
+      panel.hidden = expanded;
+      button.textContent = expanded ? "Lihat preview langsung" : "Tutup preview";
+
+      if (!expanded && !frame.src) {
+        frame.src = frame.dataset.previewFrame;
+      }
+    });
+  });
+
+  document.querySelectorAll("[data-preview-fullscreen]").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const preview = button.closest(".portfolio-live-preview");
+      if (!preview) return;
+      try {
+        if (document.fullscreenElement === preview) {
+          await document.exitFullscreen();
+        } else if (preview.requestFullscreen) {
+          await preview.requestFullscreen();
+        }
+      } catch {
+        button.textContent = "Mode layar penuh tidak tersedia";
+      }
+    });
+  });
+
 })();
