@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087BFF">
+  <meta name="description" content="Susun kebutuhan website bersama BDS Project Planner. Buat ringkasan proyek dan kirim langsung ke BALLACK Digital Studio.">
+  <title>BDS Project Planner — BALLACK Digital Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/ballack-logo-neon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/project-planner.css">
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/project-planner.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Ballack Digital Studio, beranda">
+        <img class="brand-logo" src="assets/images/ballack-logo-neon.png" alt="" width="48" height="48">
+        <span class="brand-name">BALLACK <strong>DIGITAL STUDIO</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <a href="tentang-kami.html">Tentang</a><a href="layanan.html">Layanan</a><a href="portofolio.html">Portofolio</a><a href="proses.html">Proses</a><a href="project-planner.html" aria-current="page">Project Planner</a><a href="diskusikan-proyek.html" class="nav-cta">Diskusikan Proyek</a>
+      </nav>
+    </div>
+  </header>
+  <main id="konten">
+    <section class="planner-hero">
+      <div class="container planner-hero-inner">
+        <p class="eyebrow"><span class="eyebrow-line"></span> BDS PROJECT PLANNER</p>
+        <h1>Mulai dari kebutuhan.<br><em>Rancang langkah digital.</em></h1>
+        <p class="planner-lead">Susun gambaran awal website atau sistem yang ingin Anda bangun. BDS Project Planner membantu merapikan kebutuhan sebelum kita berdiskusi.</p>
+        <div class="planner-meta"><span><i></i> Gratis digunakan</span><span>Tanpa akun · Tanpa biaya</span></div>
+      </div>
+      <div class="planner-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+    <section class="planner-workspace section-pad">
+      <div class="container planner-layout">
+        <form class="planner-form" id="project-planner-form">
+          <div class="planner-section-head"><span>01 / JENIS PROYEK</span><h2>Apa yang ingin Anda bangun?</h2><p>Pilih jenis solusi yang paling mendekati kebutuhan Anda.</p></div>
+          <fieldset class="project-types">
+            <legend class="sr-only">Jenis proyek</legend>
+            <label class="project-type"><input type="radio" name="projectType" value="Website Profil & Personal" required><span class="type-mark">01</span><span><strong>Website Profil & Personal</strong><small>Profil individu, profesional, atau bisnis.</small></span><i>↗</i></label>
+            <label class="project-type"><input type="radio" name="projectType" value="Website Organisasi & Lembaga"><span class="type-mark">02</span><span><strong>Website Organisasi & Lembaga</strong><small>Profil, program, berita, dan informasi resmi.</small></span><i>↗</i></label>
+            <label class="project-type"><input type="radio" name="projectType" value="Portal Informasi"><span class="type-mark">03</span><span><strong>Portal Informasi</strong><small>Publikasi berita, artikel, dan konten.</small></span><i>↗</i></label>
+            <label class="project-type"><input type="radio" name="projectType" value="Sistem Informasi"><span class="type-mark">04</span><span><strong>Sistem Informasi</strong><small>Aplikasi web untuk data dan alur kerja.</small></span><i>↗</i></label>
+            <label class="project-type"><input type="radio" name="projectType" value="Belum yakin / perlu konsultasi"><span class="type-mark">?</span><span><strong>Belum yakin</strong><small>Saya ingin berkonsultasi lebih dulu.</small></span><i>↗</i></label>
+          </fieldset>
+          <div class="planner-divider"></div>
+          <div class="planner-section-head"><span>02 / TUJUAN & KEBUTUHAN</span><h2>Apa yang ingin dicapai?</h2><p>Pilih tujuan utama dan fitur yang Anda perlukan. Anda bisa memilih lebih dari satu fitur.</p></div>
+          <label class="field-label" for="project-goal">Tujuan utama</label>
+          <select id="project-goal" name="goal" required>
+            <option value="">Pilih tujuan proyek</option>
+            <option>Membangun identitas dan kredibilitas digital</option>
+            <option>Menyediakan informasi kepada publik</option>
+            <option>Mempublikasikan berita dan konten</option>
+            <option>Mengelola data dan administrasi</option>
+            <option>Mengotomatisasi proses kerja</option>
+            <option>Tujuan lainnya / perlu didiskusikan</option>
+          </select>
+          <span class="field-label">Fitur yang dibutuhkan</span>
+          <div class="feature-options">
+            <label><input type="checkbox" name="features" value="Halaman profil dan informasi"><span>Profil & informasi</span></label>
+            <label><input type="checkbox" name="features" value="Berita dan artikel"><span>Berita & artikel</span></label>
+            <label><input type="checkbox" name="features" value="Galeri foto dan video"><span>Galeri foto/video</span></label>
+            <label><input type="checkbox" name="features" value="Formulir online"><span>Formulir online</span></label>
+            <label><input type="checkbox" name="features" value="Login dan hak akses pengguna"><span>Login & hak akses</span></label>
+            <label><input type="checkbox" name="features" value="Dashboard pengelolaan"><span>Dashboard pengelolaan</span></label>
+            <label><input type="checkbox" name="features" value="Pencarian dan filter data"><span>Pencarian & filter data</span></label>
+            <label><input type="checkbox" name="features" value="Fitur lainnya yang perlu dibahas"><span>Fitur lainnya</span></label>
+          </div>
+          <div class="planner-divider"></div>
+          <div class="planner-section-head"><span>03 / RENCANA PENGERJAAN</span><h2>Kapan ingin dimulai?</h2><p>Perkiraan ini hanya membantu kami memahami prioritas Anda.</p></div>
+          <label class="field-label" for="timeline">Target waktu</label>
+          <select id="timeline" name="timeline" required>
+            <option value="">Pilih perkiraan waktu</option>
+            <option>Secepatnya</option><option>Dalam 1 bulan ke depan</option><option>Dalam 1–3 bulan</option><option>Lebih dari 3 bulan</option><option>Masih tahap perencanaan</option>
+          </select>
+          <label class="field-label" for="project-notes">Catatan tambahan <span>(opsional)</span></label>
+          <textarea id="project-notes" name="notes" rows="4" maxlength="1200" placeholder="Ceritakan kebutuhan, gambaran fitur, atau hal khusus yang perlu kami ketahui..."></textarea>
+          <div class="planner-divider"></div>
+          <div class="planner-section-head"><span>04 / KONTAK</span><h2>Bagaimana kami menyapa Anda?</h2><p>Nama membantu kami membuka percakapan dengan lebih personal.</p></div>
+          <div class="contact-fields">
+            <label class="field-label" for="contact-name">Nama <span>(opsional)</span><input id="contact-name" name="name" type="text" maxlength="80" autocomplete="name" placeholder="Nama Anda"></label>
+            <label class="field-label" for="contact-org">Organisasi / usaha <span>(opsional)</span><input id="contact-org" name="organization" type="text" maxlength="100" autocomplete="organization" placeholder="Nama organisasi atau usaha"></label>
+          </div>
+          <button class="button button-primary planner-submit" type="submit">Buat Ringkasan Proyek <span aria-hidden="true">↗</span></button>
+          <p class="planner-privacy">Informasi yang Anda isi hanya digunakan untuk menyusun ringkasan di perangkat ini. Tidak ada data yang dikirim sebelum Anda menekan tombol WhatsApp.</p>
+        </form>
+        <aside class="planner-side">
+          <div class="planner-side-top"><span>PROJECT SNAPSHOT</span><div class="snapshot-orb">B<span>.</span></div><h2>Gagasan Anda,<br><em>lebih terarah.</em></h2><p>Isi langkah-langkah di samping. Ringkasan kebutuhan akan muncul di sini dan bisa Anda periksa sebelum dikirim.</p></div>
+          <div class="planner-progress"><div><span>PROGRESS</span><strong id="planner-progress-value">0%</strong></div><div class="progress-track"><i id="planner-progress-bar"></i></div></div>
+          <div class="planner-summary" id="planner-summary" aria-live="polite">
+            <p class="summary-empty">Ringkasan proyek akan tampil setelah Anda melengkapi informasi utama.</p>
+          </div>
+          <div class="planner-result-actions" id="planner-result-actions" hidden>
+            <a class="button button-primary" id="planner-whatsapp" href="https://wa.me/628218852545" target="_blank" rel="noopener noreferrer">Kirim ke WhatsApp <span aria-hidden="true">↗</span></a>
+            <button class="button button-quiet" id="planner-copy" type="button">Salin ringkasan</button>
+            <p id="planner-copy-status" role="status"></p>
+          </div>
+          <p class="planner-side-note">BDS Project Planner tidak menghitung harga atau menjanjikan durasi pengerjaan. Detail tersebut dibahas bersama setelah kebutuhan dipahami.</p>
+        </aside>
+      </div>
+    </section>
+    <section class="planner-bottom"><div class="container"><p class="eyebrow"><span class="eyebrow-line"></span> LANGKAH BERIKUTNYA</p><h2>Sudah punya gambaran?<br><em>Mari diskusikan bersama.</em></h2><a class="text-link" href="diskusikan-proyek.html">Hubungi BALLACK Digital Studio <span>→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-top"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/images/ballack-logo-neon.png" alt="" width="48" height="48"><span class="brand-name">BALLACK <strong>DIGITAL STUDIO</strong></span></a><p>Membangun Identitas Digital,<br>Menghubungkan Aspirasi.</p><a class="back-top" href="#">Kembali ke atas ↑</a></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Ballack Digital Studio. Hak cipta dilindungi.</span><span>Papua, Indonesia</span></div></footer>
+</body>
+</html>
