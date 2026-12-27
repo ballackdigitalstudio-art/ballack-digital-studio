@@ -36,3 +36,41 @@
  .hero-foot{font-size:10px;gap:12px}
 }
 @media(prefers-reduced-motion:reduce){.hero:before,.hero:after,.hero-logo,.bds-portal-core,.bds-portal-core:before,.bds-portal-core:after{animation:none!important}}
+
+/* BDS future identity: the official logo remains the primary mark; BDS is atmospheric typography. */
+.hero-logo{z-index:3}
+.hero-symbol{
+  z-index:2;
+  right:clamp(4%,calc((100% - 1280px)/2 + 2%),8%);
+  bottom:7%;
+  color:rgba(32,217,255,.105);
+  font:800 clamp(108px,15vw,204px)/.82 var(--display);
+  letter-spacing:.13em;
+  padding-left:.13em;
+  white-space:nowrap;
+  -webkit-text-stroke:1px rgba(91,226,255,.22);
+  text-shadow:0 0 24px rgba(32,217,255,.14),0 0 70px rgba(8,123,255,.12);
+  transform:perspective(700px) rotateY(-12deg);
+  pointer-events:none;
+  user-select:none;
+}
+.hero-orbit{border-color:rgba(72,211,255,.22);box-shadow:0 0 34px rgba(32,217,255,.07)}
+.orbit-one{border-width:1px}
+.orbit-two{border-color:rgba(32,217,255,.17);opacity:.5}
+.hero:before{box-shadow:0 0 0 1px rgba(32,217,255,.08),0 0 0 32px rgba(8,123,255,.035),0 0 0 82px rgba(8,123,255,.018),inset 0 0 100px rgba(32,217,255,.06)}
+.hero:after{border-color:rgba(32,217,255,.2);opacity:.7}
+.hero-grid{opacity:.09}
+@media(max-width:720px){
+  .hero-symbol{
+    right:10%;
+    bottom:190px;
+    font-size:clamp(66px,18vw,104px);
+    letter-spacing:.1em;
+    padding-left:.1em;
+    transform:perspective(500px) rotateY(-8deg);
+  }
+  .hero-logo{z-index:3}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-symbol{transform:none}
+}
