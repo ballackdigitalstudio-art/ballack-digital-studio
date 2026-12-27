@@ -408,3 +408,26 @@ body{isolation:isolate}
 @media(max-width:980px){.page-scene{right:2%;width:40vw;opacity:.9}.process-node{width:48%}.process-node b{font-size:10px}}
 @media(max-width:720px){.page-scene{top:auto;bottom:18px;right:50%;transform:translateX(50%);width:min(88vw,390px);height:300px;min-height:0;opacity:.78}.about-hero,.services-hero,.portfolio-hero,.service-page-hero{padding-bottom:330px!important;min-height:720px!important}.about-hero .container,.services-hero .container,.portfolio-hero .container{width:calc(100% - 44px)}.about-hero h1,.services-hero h1,.portfolio-hero h1{font-size:clamp(40px,10vw,56px)}.service-page-hero .container{width:calc(100% - 44px)}.process-scene{height:270px}.process-node{padding:10px;width:47%}.process-node b{font-size:9px}.process-node span{font-size:7px}.contact-core{width:92px;height:92px;font-size:21px}.contact-message{width:116px;padding:10px}.portfolio-tile{height:70%}.scene-tag{bottom:7%}}
 @media(prefers-reduced-motion:reduce){.page-scene *,.page-scene:before{animation:none!important}}
+
+
+/* FUTURE INTERFACE refinement — stronger composition and purposeful motion */
+.about-hero,.services-hero,.portfolio-hero,.service-page-hero{position:relative;overflow:hidden;isolation:isolate}
+.about-hero .container,.services-hero .container,.portfolio-hero .container,.service-page-hero .container{width:min(1280px,calc(100% - 10vw));margin-inline:auto}
+.about-hero .container,.services-hero .container,.portfolio-hero .container,.service-page-hero .container{z-index:3}
+.page-scene{z-index:2;display:block;opacity:1;contain:layout paint}
+.page-scene:before{inset:2%;background:radial-gradient(ellipse at 50% 50%,rgba(32,217,255,.26),rgba(8,123,255,.11) 42%,transparent 72%);filter:blur(24px)}
+.about-scene .scene-ring-a{inset:2%;border-color:rgba(8,123,255,.36);box-shadow:0 0 0 18px rgba(8,123,255,.045),0 0 0 52px rgba(8,123,255,.025),inset 0 0 55px rgba(32,217,255,.12);animation:scene-spin 46s linear infinite}
+.about-scene .scene-ring-b{inset:15%;border:1px dashed rgba(8,123,255,.4);animation:scene-spin 32s linear infinite reverse}
+.about-scene img{width:min(62%,330px);max-height:330px;object-fit:contain;animation:scene-float 7s ease-in-out infinite;filter:drop-shadow(0 20px 38px rgba(0,44,112,.35)) drop-shadow(0 0 34px rgba(32,217,255,.42))}
+.browser-front{transform:rotate(-5deg) translateZ(30px);box-shadow:0 32px 72px rgba(0,58,130,.22),inset 0 1px rgba(255,255,255,.9)}
+.browser-back{transform:rotate(8deg) translateZ(-20px)}
+.browser-hero-block:after{animation:scene-spin 22s linear infinite}
+.portfolio-tile-front{box-shadow:0 32px 72px rgba(0,58,130,.22),inset 0 1px rgba(255,255,255,.85)}
+.tile-art-glow{position:relative;overflow:hidden}.tile-art-glow:after{content:"";position:absolute;inset:-50%;background:linear-gradient(110deg,transparent 42%,rgba(255,255,255,.55) 50%,transparent 58%);transform:translateX(-70%);animation:scene-sheen 5.5s ease-in-out infinite}
+.process-line{transform:rotate(-14deg);transform-origin:left center;background:linear-gradient(90deg,transparent,#20d9ff 18%,#087bff 82%,transparent);background-size:200% 100%;animation:process-flow 5s linear infinite}
+.process-node{transition:transform .4s ease,box-shadow .4s ease}.node-one{animation:node-drift 7s ease-in-out infinite}.node-two{animation:node-drift 8s ease-in-out infinite reverse}.node-three{animation:node-drift 9s ease-in-out infinite}.node-four{animation:node-drift 7.5s ease-in-out infinite reverse}
+.contact-orbit-a{animation:contact-orbit 18s linear infinite}.contact-orbit-b{animation:contact-orbit 28s linear infinite reverse}
+.contact-core{box-shadow:0 0 0 14px rgba(32,217,255,.08),0 0 70px rgba(8,123,255,.5),inset 0 0 24px rgba(255,255,255,.58)}
+@keyframes scene-sheen{0%,25%{transform:translateX(-75%)}70%,100%{transform:translateX(75%)}}@keyframes process-flow{to{background-position:200% 0}}@keyframes node-drift{0%,100%{translate:0 0}50%{translate:0 -9px}}@keyframes contact-orbit{to{transform:rotate(336deg)}}
+@media(max-width:720px){.about-hero,.services-hero,.portfolio-hero,.service-page-hero{padding-bottom:330px!important;min-height:740px!important}.page-scene{bottom:14px!important;opacity:.92!important}.about-hero .container,.services-hero .container,.portfolio-hero .container,.service-page-hero .container{width:calc(100% - 44px)}.process-scene{height:270px}.contact-scene{height:270px}}
+@media(prefers-reduced-motion:reduce){.page-scene *,.page-scene:before{animation:none!important}}
