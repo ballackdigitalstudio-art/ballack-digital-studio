@@ -104,6 +104,10 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
 // BDS AI Companion — persistent visitor assistant.
 (() => {
   if (document.querySelector(".bds-assistant")) return;
+  const assistantStyles = document.createElement("link");
+  assistantStyles.rel = "stylesheet";
+  assistantStyles.href = "/assets/css/bds-assistant.css";
+  document.head.append(assistantStyles);
 
   const root = document.createElement("section");
   root.className = "bds-assistant";
