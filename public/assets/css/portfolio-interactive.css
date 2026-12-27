@@ -1,0 +1,34 @@
+/* Interactive portfolio — BDS Future Glass */
+.portfolio-controls{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:0 0 28px}
+.portfolio-filters{display:flex;gap:10px;flex-wrap:wrap}
+.portfolio-filter{appearance:none;border:1px solid rgba(5,74,137,.28);border-radius:999px;padding:9px 16px;background:rgba(255,255,255,.22);color:#064C86;font:700 12px var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.portfolio-filter:hover{transform:translateY(-2px);border-color:#087BFF}
+.portfolio-filter[aria-pressed=true]{background:#075DBB;color:#fff;border-color:#075DBB;box-shadow:0 8px 20px rgba(5,77,150,.18)}
+.portfolio-count{margin:0;color:#164C72;font-size:12px}
+.portfolio-card{display:flex;flex-direction:column}
+.portfolio-preview{position:relative;min-height:270px;display:flex;flex-direction:column;justify-content:space-between}
+.portfolio-preview:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.13) 48%,transparent 68%);transform:translateX(-120%);transition:transform .8s ease}
+.portfolio-card:hover .portfolio-preview:after{transform:translateX(120%)}
+.preview-org-head{margin-top:30px;display:flex;flex-direction:column;gap:7px}
+.preview-org-head b{font:800 clamp(17px,2vw,24px)/1.15 var(--display);letter-spacing:-.04em}
+.preview-org-head span{font-size:10px;opacity:.82}
+.preview-org-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:9px;margin-top:20px}
+.preview-org-grid div{height:72px;border:1px solid rgba(255,255,255,.36);border-radius:8px;background:linear-gradient(145deg,rgba(255,255,255,.25),rgba(255,255,255,.06))}
+.preview-org-grid div:first-child{background:linear-gradient(145deg,rgba(32,217,255,.48),rgba(255,255,255,.08))}
+.preview-profile-content{display:flex;align-items:center;gap:18px}
+.preview-avatar{width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.65);border-radius:50%;background:rgba(255,255,255,.15);font:800 17px var(--display)}
+.preview-lines{display:grid;gap:8px;flex:1}
+.preview-lines b{height:7px;border-radius:99px;background:rgba(255,255,255,.72)}
+.preview-lines b:nth-child(2){width:72%;opacity:.7}.preview-lines b:nth-child(3){width:48%;opacity:.5}
+.portfolio-card-body{display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.portfolio-card-body>p{flex:1}
+.portfolio-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:14px}
+.portfolio-detail-toggle{border:0;border-bottom:1px solid rgba(189,246,255,.65);padding:5px 0;background:transparent;color:#BDF6FF;font:700 12px var(--body);cursor:pointer}
+.portfolio-detail-toggle:hover{color:#fff}
+.portfolio-detail{width:100%;margin-top:18px;padding:18px;border:1px solid rgba(189,246,255,.28);border-radius:12px;background:rgba(2,34,77,.24);color:#F7FCFF}
+.portfolio-detail[hidden],.portfolio-card[hidden]{display:none}
+.portfolio-detail h4{margin:0 0 8px;color:#BDF6FF;font-size:14px;letter-spacing:0}
+.portfolio-detail p{margin:0;color:rgba(255,255,255,.9);font-size:13px;line-height:1.8}
+.portfolio-card:focus-within{outline:2px solid rgba(32,217,255,.8);outline-offset:4px}
+@media(max-width:720px){.portfolio-controls{align-items:flex-start}.portfolio-filters{gap:8px}.portfolio-filter{padding:8px 12px}.portfolio-preview{min-height:245px}.portfolio-actions{gap:14px}}
+@media(prefers-reduced-motion:reduce){.portfolio-filter,.portfolio-preview:after{transition:none}}
